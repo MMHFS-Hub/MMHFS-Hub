@@ -1,13 +1,20 @@
 # Muhammad Hammad
 
-I build Next.js websites, SaaS apps, online stores and n8n automations.
+I build Next.js websites, 3D product pages, SaaS apps, online stores and n8n automations.
 Full stack developer in Islamabad, Pakistan. I run the software house [CodesKitchen](https://codeskitchen.com).
 
 **[Start a project on Fiverr](https://www.fiverr.com/hammadwebexpert)** · [CodesKitchen](https://codeskitchen.com) · [LinkedIn](https://www.linkedin.com/company/codeskitchen/)
 
-## Try it yourself
+## A mechanical watch in your browser
 
-Two demos you can use right now, with all of their code.
+<a href="https://mmhfs-hub.github.io/3d-watch-configurator/"><img src="pictures/watch.webp" width="100%" alt="A 3D wristwatch runs, comes apart into its wheels, and changes its colours"></a>
+
+It shows your own time, and every gear turns at its real speed. Scroll and it comes apart. Then design your own, put your name on the dial and send it as a link.
+Built with Next.js and three.js. No bought 3D model: every part is drawn in code.
+
+**[Open the watch](https://mmhfs-hub.github.io/3d-watch-configurator/)** · [See the code](https://github.com/MMHFS-Hub/3d-watch-configurator)
+
+## Two more demos you can use
 
 <table>
   <tr>
@@ -41,7 +48,7 @@ Every project has automatic tests that run on GitHub after each change.
 
 |                   |                                                    |
 | ----------------- | -------------------------------------------------- |
-| Websites and apps | Next.js, React, TypeScript, Tailwind CSS           |
+| Websites and apps | Next.js, React, TypeScript, Tailwind CSS, three.js |
 | Behind the screen | Node.js, PostgreSQL, Stripe                        |
 | Online stores     | WooCommerce, WordPress, PHP                        |
 | Automation        | n8n, AI assistants, Google Sheets, Slack, CRM apps |
