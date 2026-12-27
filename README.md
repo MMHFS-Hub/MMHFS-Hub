@@ -28,9 +28,14 @@ Two demos you can use right now, with all of their code.
 
 ## More to look at
 
-| Project                                                                         | What it does                                                                                       |
-| ------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| [react-nextjs-bug-fixes](https://github.com/MMHFS-Hub/react-nextjs-bug-fixes)   | 10 common bugs with the broken code, the fix, and a test that proves it                            |
+| Project                                                                           | What it does                                                                                    |
+| --------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
+| [n8n-lead-workflows](https://github.com/MMHFS-Hub/n8n-lead-workflows)             | Brings website leads and shop orders to Google Sheets, Slack and HubSpot. An AI rates each lead |
+| [nodejs-saas-api](https://github.com/MMHFS-Hub/nodejs-saas-api)                   | The backend of a subscription app: accounts, teams with roles, and payments with Stripe         |
+| [woocommerce-order-alerts](https://github.com/MMHFS-Hub/woocommerce-order-alerts) | A WordPress plugin that reports paid orders and low stock to Slack, Telegram or your own app    |
+| [react-nextjs-bug-fixes](https://github.com/MMHFS-Hub/react-nextjs-bug-fixes)     | 10 common bugs with the broken code, the fix, and a test that proves both                       |
+
+Every project has automatic tests that run on GitHub after each change.
 
 ## What I work with
 
