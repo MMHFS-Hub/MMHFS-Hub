@@ -53,7 +53,7 @@ It shows your own time, and every wheel turns at its real speed. Scroll and it c
     <td width="50%" valign="top">
       <a href="https://mmhfs-hub.github.io/nodejs-saas-api/"><img src="pictures/darban.webp" width="100%" alt="Requests run as marbles through a machine, and the bad ones drop out"></a>
       <h3>Darban, the backend of a SaaS</h3>
-      <p>Teams, roles, Stripe payments and API keys. Try nine attacks on it: every request is a marble.</p>
+      <p>Teams, roles, Stripe payments and API keys. Try eight attacks on it: every request is a marble.</p>
       <p><sub>Node.js, PostgreSQL, Stripe</sub></p>
       <p><b><a href="https://mmhfs-hub.github.io/nodejs-saas-api/">Open it</a></b> · <a href="https://github.com/MMHFS-Hub/nodejs-saas-api">See the code</a></p>
     </td>
